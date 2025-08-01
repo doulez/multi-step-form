@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Multi-step-form</title>
+</head>
+<body>
+    <main class="main">
+        <section class="step-container">
+            <div class="step-list">
+                <div class="step-item">
+                    <div class="step-number">1</div>
+                    <div class="step-text">
+                        <p class="step-header">STEP 1</p>
+                        <p class="step-description">YOUR INFO</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number active">2</div>
+                    <div class="step-text">
+                        <p class="step-header">STEP 2</p>
+                        <p class="step-description">SELECT PLAN</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">3</div>
+                    <div class="step-text">
+                        <p class="step-header">STEP 3</p>
+                        <p class="step-description">ADD-ONS</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">4</div>
+                    <div class="step-text">
+                        <p class="step-header">STEP 4</p>
+                        <p class="step-description">SUMMARY</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="select">
+            <h1 class="select-header">Select your plan</h1>
+            <p class="select-text">You have the option of monthly or yearly billing.</p>
+            <div class="select-list">
+                <div class="select-item" tabindex="1">
+                    <img src="./svg/Arcade.svg" alt="">
+                    <div class="select-description">
+                        <p class="select-title">Arcade</p>
+                        <span class="select-money">$9/mo</span>
+                    </div>
+                </div>
+                <div class="select-item" tabindex="2">
+                    <img src="./svg/Advance.svg" alt="">
+                    <div class="select-description">
+                        <p class="select-title">Advance</p>
+                        <span class="select-money">$12/mo</span>
+                    </div>
+                </div>
+                <div class="select-item" tabindex="3">
+                    <img src="./svg/Pro.svg" alt="">
+                    <div class="select-description">
+                        <p class="select-title">Pro</p>
+                        <span class="select-money">$15/mo</span>
+                    </div>
+                </div>
+            </div>
+            <form action="./index-3.html" class="form-2">
+                <div class="toggle-container">
+                    <span class="monthly-label">Monthly</span>
+                    <label class="switch">
+                        <input type="checkbox">
+                        <span class="slider round"></span>
+                    </label>
+                    <span class="yearly-label">Yearly</span>
+                </div>
+                <div class="select-link">
+                    <a href="./index-1.html" class="link-back">Go Back</a>
+                    <button type="submit" class="submit-button btn-3">Next Step</button>
+                </div>
+            </form>
+        </section>
+        </div> 
+    </main>
+</body>
+</html>
