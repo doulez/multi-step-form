@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Multi-step-form</title>
+</head>
+<body>
+    <main class="main">
+        <section class="step-container">
+            <div class="step-list">
+                <div class="step-item">
+                    <div class="step-number active">1</div>
+                    <div class="step-text">
+                        <p class="step-header">STEP 1</p>
+                        <p class="step-description">YOUR INFO</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">2</div>
+                    <div class="step-text">
+                        <p class="step-header">STEP 2</p>
+                        <p class="step-description">SELECT PLAN</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">3</div>
+                    <div class="step-text">
+                        <p class="step-header">STEP 3</p>
+                        <p class="step-description">ADD-ONS</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">4</div>
+                    <div class="step-text">
+                        <p class="step-header">STEP 4</p>
+                        <p class="step-description">SUMMARY</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="registration">
+            <h1 class="registration-header">Personal info</h1>
+            <p class="registration-text">Please provide your name, email address, and phone number.</p>
+            <form action="./index-2.html" class="registration-form">
+                <label for="name-field" class="label">Name</label>
+                <input type="text" id="name-field" placeholder="e.g.Stephen King" required>
+                <label for="email-field" class="label">Email</label>
+                <input type="email" id="email-field" placeholder="e.g.stephenking@lorem.com" required>
+                <label for="phone-field" class="label">Phone Number</label>
+                <input type="tel" id="phone-field" pattern="\{+1}\s\d{3}\s\d{3}\s\d{2}\s\d{2}" placeholder="e.g.+1 123 456 789" required>
+                <button type="submit" class="submit-button">Next Step</button>
+            </form>
+        </section>
+        </div> 
+    </main>
+</body>
+</html>
